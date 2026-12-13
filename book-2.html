@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOOK-002 — 1984 (Hồ Sơ Mẫu 02)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- ĐỔI MÀU THỂ LOẠI CỦA TRANG NÀY BẰNG CÁCH ĐỔI CLASS DƯỚI ĐÂY: theme-green | theme-amber | theme-red -->
+<body class="theme-red">
+
+  <!-- THANH ĐIỀU HƯỚNG DÙNG CHUNG -->
+  <header class="archive-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-sigil" aria-hidden="true"></span>
+        <span>KHO LƯU TRỮ TÀI LIỆU</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng hồ sơ sách">
+        <a href="index.html" class="nav-link">KHO LƯU TRỮ</a>
+        <a href="book-1.html" class="nav-link">BOOK-001</a>
+        <a href="book-2.html" class="nav-link active">BOOK-002</a>
+        <a href="book-3.html" class="nav-link">BOOK-003</a>
+        <a href="book-4.html" class="nav-link">BOOK-004</a>
+        <a href="book-5.html" class="nav-link">BOOK-005</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- KHUNG BỌC HỒ SƠ (CHECKBOX) -->
+  <main class="dossier-wrapper">
+    <input type="checkbox" id="auth-toggle" class="auth-checkbox" aria-label="Chuyển đổi quyền truy cập Cấp 4">
+    <div class="scan-beam" aria-hidden="true"></div>
+
+    <article class="dossier-sheet">
+      <!-- DẤU MỘC ĐỎ KHI MỞ KHÓA CẤP 4 -->
+      <div class="classified-stamp" aria-hidden="true">ĐÃ GIẢI MẬT // CẤP 4</div>
+
+      <!-- THANH THÔNG SỐ ĐẦU HỒ SƠ -->
+      <div class="dossier-meta-bar">
+        <div class="meta-left">
+          <span class="item-code">BOOK-002</span>
+        </div>
+        <div class="clearance-badge">
+          <span class="level-1-text">PHÂN QUYỀN: CẤP 1 // CÔNG KHAI</span>
+          <span class="level-4-text">PHÂN QUYỀN: CẤP 4 // ĐÃ GIẢI MẬT</span>
+        </div>
+      </div>
+
+      <!-- BỐ CỤC 2 CỘT: TRÁI (2 ẢNH) — PHẢI (NỘI DUNG 2 TẦNG) -->
+      <div class="dossier-grid">
+
+        <!-- CỘT TRÁI: ẢNH BÌA 3D + THẺ TÁC GIẢ LẬT MẶT -->
+        <aside class="evidence-column">
+          <!-- 1. ẢNH BÌA SÁCH -->
+          <div class="evidence-frame">
+            <div class="evidence-caption">
+              <span>TÀI LIỆU ẢNH 01</span>
+              <span>HIỆN VẬT GỐC</span>
+            </div>
+            <div class="cover-3d-wrap">
+              <!-- ĐỔI ĐƯỜNG DẪN ẢNH BÌA SÁCH Ở ĐÂY -->
+              <img src="assets/bia-2.svg" alt="Bìa sách 1984 (Hồ Sơ Mẫu 02)" class="cover-img">
+            </div>
+          </div>
+
+          <!-- 2. ẢNH TÁC GIẢ KIỂU POLAROID LẬT 180 ĐỘ -->
+          <div class="author-flip-card" tabindex="0" aria-label="Thẻ tác giả George Orwell, rê chuột để xem trích dẫn">
+            <div class="paperclip" aria-hidden="true"></div>
+            <div class="author-flip-inner">
+              <!-- Mặt trước: Ảnh tác giả -->
+              <div class="author-face author-front">
+                <div class="author-photo-box">
+                  <!-- ĐỔI ĐƯỜNG DẪN ẢNH TÁC GIẢ Ở ĐÂY -->
+                  <img src="assets/tacgia-2.svg" alt="Tác giả George Orwell" class="author-img">
+                </div>
+                <div class="author-label-bar">
+                  <div class="author-name-small">George Orwell</div>
+                </div>
+              </div>
+              <!-- Mặt sau: Câu trích dẫn -->
+              <div class="author-face author-back">
+                <span class="quote-tag">[ TRÍCH DẪN LƯU TRỮ ]</span>
+                <p class="author-quote">“Kẻ nào kiểm soát quá khứ sẽ kiểm soát tương lai. Kẻ nào kiểm soát hiện tại sẽ kiểm soát quá khứ.”</p>
+                <span class="author-quote-sign">— George Orwell</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- CỘT PHẢI: TÊN SÁCH + NỘI DUNG TẦNG 1 & TẦNG 4 -->
+        <div class="dossier-content">
+          <div class="book-header">
+            <h1 class="book-title">1984 (Hồ Sơ Mẫu 02)</h1>
+            <p class="book-author-line">Đối tượng khởi tạo: George Orwell</p>
+            <span class="genre-pill"><span class="genre-dot"></span>PHẢN ĐỊA ĐÀNG • CHÍNH TRỊ</span>
+          </div>
+
+          <!-- ===================================================
+               TẦNG 1: HỒ SƠ CÔNG KHAI (CẤP 1)
+               =================================================== -->
+          <div class="tier-1-content">
+            <section class="containment-box">
+              <h2 class="section-heading">MỤC 01 // HỒ SƠ TÁC GIẢ &amp; NGUỒN CẢM HỨNG (RÚT GỌN)</h2>
+              <p>George Orwell (1903–1950), tên thật là Eric Arthur Blair, là nhà văn và nhà báo người Anh nổi tiếng với văn phong sắc sảo, trực diện. Những năm tháng làm phóng viên và quan sát biến động châu Âu thập niên 1940 đã giúp ông viết nên một bức tranh viễn tưởng về xã hội hiện đại.</p>
+            </section>
+
+            <section class="dossier-section">
+              <h2 class="section-heading">MỤC 02 // MÔ TẢ VẬT THỂ (TÓM TẮT CÔNG KHAI)</h2>
+              <p>Câu chuyện xoay quanh Winston Smith, một nhân viên lưu trữ sống tại London thuộc siêu quốc gia Oceania. Công việc hằng ngày của anh là biên tập lại các bài báo cũ tại Bộ Sự Thật để đảm bảo mọi tài liệu lịch sử luôn gọn gàng, thống nhất.</p>
+              <p>Giữa nhịp sống ngăn nắp và những khẩu hiệu quen thuộc vang lên khắp phố phường, Winston bắt đầu mua một cuốn sổ tay bìa kem cũ để ghi lại những suy nghĩ đời thường và dần tìm thấy mối đồng cảm kỳ lạ với một đồng nghiệp nữ tên Julia.</p>
+            </section>
+
+            <section class="dossier-section log-box">
+              <h2 class="section-heading">MỤC 03 // NHẬT KÝ TIẾP XÚC</h2>
+              <div class="log-meta">GHI NHẬN: BẢN BÁO CÁO PHỔ THÔNG // CHƯA GIẢI MẬT</div>
+              <p>Một tác phẩm kinh điển mang màu sắc u trầm nhưng lôi cuốn, giúp người đọc suy ngẫm về sức mạnh của ngôn từ, báo chí và ký ức cá nhân. (Bạn có thể thay nội dung cuốn sách thứ 2 của riêng mình tại đây).</p>
+            </section>
+
+            <!-- NÚT MỞ KHÓA CẤP 4 -->
+            <div class="clearance-gate">
+              <p class="gate-note">CẢNH BÁO: HỒ SƠ NÀY CÒN PHỤ LỤC BỊ NIÊM PHONG CHỨA CHỨA NHẬN THỨC ĐỘC VÀ NỘI DUNG BỊ XÓA.</p>
+              <label for="auth-toggle" class="auth-btn">[ CUNG CẤP QUYỀN TRUY CẬP CẤP 4 ]</label>
+            </div>
+          </div>
+
+          <!-- ===================================================
+               TẦNG 2: HỒ SƠ GIẢI MẬT (CẤP 4)
+               =================================================== -->
+          <div class="tier-4-content">
+            <div class="declassified-banner">
+              [ XÁC THỰC THÀNH CÔNG ] — BẠN ĐANG XEM BẢN GỐC CẤP 4.
+            </div>
+
+            <section class="containment-box">
+              <h2 class="section-heading">MỤC 01 // HỒ SƠ TÁC GIẢ &amp; NGUỒN CẢM HỨNG (BẢN GIẢI MẬT)</h2>
+              <p>Viết <em>1984</em> trong những năm cuối đời khi căn bệnh lao phổi đã bào mòn gần hết sức lực trên hòn đảo Jura hẻo lánh, George Orwell gần như chạy đua với thần chết để hoàn thành lời cảnh tỉnh cuối cùng gửi tới nhân loại.</p>
+              <p>Nguồn cảm hứng của ông không đến từ trí tưởng tượng xa xôi, mà từ chính những gì ông chứng kiến trong các bộ máy tuyên truyền thời chiến: <span class="redacted" tabindex="0">khi ngôn ngữ bị cắt xén bằng “Ngôn Ngữ Mới”, con người sẽ không còn đủ từ vựng để hình thành ngay cả một ý nghĩ phản kháng.</span></p>
+            </section>
+
+            <section class="dossier-section">
+              <h2 class="section-heading">MỤC 02 // MÔ TẢ VẬT THỂ (NỘI DUNG ĐẦY ĐỦ)</h2>
+              <p>Dưới ánh nhìn không bao giờ chớp của những màn hình hai chiều và khẩu hiệu “Anh Cả Đang Theo Dõi Ngươi”, Oceania không chỉ trừng phạt hành động — họ trừng phạt cả <strong>Tội Tư Tưởng</strong>. Công việc của Winston thực chất là xóa bỏ lịch sử mỗi ngày để chân lý luôn thuộc về kẻ nắm quyền.</p>
+              <p>Cuộc nổi loạn thầm lặng của Winston và Julia nhanh chóng sụp đổ khi họ phát hiện <span class="redacted" tabindex="0">ngay cả người dẫn đường O’Brien mà Winston tin tưởng suốt bao năm thực chất là đặc vụ cấp cao của Cảnh Sát Tư Tưởng, và căn phòng bí mật của họ đã bị gắn màn hình theo dõi từ ngày đầu tiên.</span></p>
+              <p>Trong Phòng 101 khét tiếng, hệ thống không giết chết thể xác ngay lập tức; nó bẻ gãy tinh thần cho tới khi nạn nhân <span class="redacted" tabindex="0">tự nguyện phản bội người mình yêu nhất và thực sự tin rằng hai cộng hai bằng năm.</span></p>
+            </section>
+
+            <section class="dossier-section log-box">
+              <h2 class="section-heading">MỤC 03 // NHẬT KÝ TIẾP XÚC — BÁO CÁO NGHIÊN CỨU VIÊN</h2>
+              <div class="log-meta">TRẠNG THÁI: ĐÃ XÁC THỰC CẤP 4 // GHI CHÉP CẢM NHẬN CÁ NHÂN</div>
+              <p>Điều rợn người nhất của <em>1984</em> là cảm giác ngột ngạt lan dần qua từng chương mà không có bất kỳ lối thoát màu hồng nào. Không có anh hùng lật đổ chế độ, chỉ có một con người nhỏ bé bị nghiền nát cả ký ức lẫn nhân dạng.</p>
+              <p><span class="highlight-sweep">Khi quyền định nghĩa sự thật rơi trọn vào tay một thế lực duy nhất, ngay cả ký ức trong đầu ta cũng có thể trở thành tang vật kết tội.</span></p>
+            </section>
+
+            <!-- NÚT KHÓA LẠI VỀ CẤP 1 -->
+            <div class="clearance-gate">
+              <p class="gate-note">HÃY NIÊM PHONG LẠI TỆP SAU KHI HOÀN TẤT NGHIÊN CỨU.</p>
+              <label for="auth-toggle" class="auth-btn auth-btn-lock">[ NIÊM PHONG LẠI HỒ SƠ — QUAY VỀ CẤP 1 ]</label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ĐIỀU HƯỚNG CUỐI TRANG THEO ĐÚNG THỨ TỰ -->
+      <footer class="dossier-footer">
+        <a href="book-1.html" class="footer-nav-btn">← BOOK-001</a>
+        <a href="index.html" class="footer-nav-btn">DANH MỤC KHO</a>
+        <a href="book-3.html" class="footer-nav-btn">BOOK-003 →</a>
+      </footer>
+    </article>
+  </main>
+
+</body>
+</html>
