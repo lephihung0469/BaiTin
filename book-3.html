@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOOK-003 — Trường Ca Achilles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-amber">
+
+  <!-- THANH ĐIỀU HƯỚNG DÙNG CHUNG -->
+  <header class="archive-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-sigil" aria-hidden="true"></span>
+        <span>KHO LƯU TRỮ TÀI LIỆU</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng hồ sơ sách">
+        <a href="index.html" class="nav-link">KHO LƯU TRỮ GỐC</a>
+        <a href="book-1.html" class="nav-link">BOOK-001</a>
+        <a href="book-2.html" class="nav-link">BOOK-002</a>
+        <a href="book-3.html" class="nav-link active">BOOK-003</a>
+        <a href="book-4.html" class="nav-link">BOOK-004</a>
+        <a href="book-5.html" class="nav-link">BOOK-005</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- KHUNG BỌC HỒ SƠ -->
+  <main class="dossier-wrapper">
+    <input type="checkbox" id="auth-toggle" class="auth-checkbox" aria-label="Chuyển đổi quyền truy cập Cấp 4">
+    <div class="scan-beam" aria-hidden="true"></div>
+
+    <article class="dossier-sheet">
+      <!-- DẤU MỘC ĐỎ ĐÓNG "CỘP" KHI MỞ KHÓA CẤP 4 -->
+      <div class="classified-stamp" aria-hidden="true">ĐÃ GIẢI MẬT // CẤP 4</div>
+
+      <!-- THANH THÔNG SỐ ĐẦU HỒ SƠ -->
+      <div class="dossier-meta-bar">
+        <div class="meta-left">
+          <span class="item-code">BOOK-003</span>
+        </div>
+        <div class="clearance-badge">
+          <span class="level-1-text">PHÂN QUYỀN: CẤP 1 // CÔNG KHAI</span>
+          <span class="level-4-text">PHÂN QUYỀN: CẤP 4 // ĐÃ GIẢI MẬT</span>
+        </div>
+      </div>
+
+      <!-- BỐ CỤC 2 CỘT: TRÁI (2 ẢNH) — PHẢI (NỘI DUNG 2 TẦNG) -->
+      <div class="dossier-grid">
+
+        <!-- CỘT TRÁI: ẢNH BÌA 3D + THẺ TÁC GIẢ LẬT MẶT -->
+        <aside class="evidence-column">
+          <!-- 1. ẢNH BÌA SÁCH -->
+          <div class="evidence-frame">
+            <div class="evidence-caption">
+              <span>TÀI LIỆU ẢNH 01</span>
+              <span>HIỆN VẬT GỐC</span>
+            </div>
+            <div class="cover-3d-wrap">
+              <!-- ĐỔI TÊN FILE ẢNH BÌA TRONG THƯ MỤC ASSETS TẠI ĐÂY -->
+              <img src="assets/anhbia3.jpg" alt="Bìa sách Trường ca Achilles" class="cover-img">
+            </div>
+          </div>
+
+          <!-- 2. ẢNH TÁC GIẢ KIỂU POLAROID LẬT 180 ĐỘ -->
+          <div class="author-flip-card" tabindex="0" aria-label="Thẻ tác giả Madeline Miller, rê chuột để xem trích dẫn">
+            <div class="paperclip" aria-hidden="true"></div>
+            <div class="author-flip-inner">
+              <div class="author-face author-front">
+                <div class="author-photo-box">
+                  <!-- ĐỔI TÊN FILE ẢNH TÁC GIẢ TRONG THƯ MỤC ASSETS TẠI ĐÂY -->
+                  <img src="assets/anhtacgia3.jpg" alt="Tác giả Madeline Miller" class="author-img">
+                </div>
+                <div class="author-label-bar">
+                  <span class="author-role">ĐỐI TƯỢNG KHỞI TẠO</span>
+                  <div class="author-name-small">Madeline Miller</div>
+                </div>
+              </div>
+              <div class="author-face author-back">
+                <span class="quote-tag">[ TRÍCH DẪN LƯU TRỮ ]</span>
+                <p class="author-quote">““Và có lẽ, nỗi đau lớn nhất chính là phải tiếp tục sống trên thế gian này khi người mình yêu thương đã ra đi.””</p>
+                <span class="author-quote-sign">— Madeline Miller</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- CỘT PHẢI: TÊN SÁCH + NỘI DUNG TẦNG 1 & TẦNG 4 -->
+        <div class="dossier-content">
+          <div class="book-header">
+            <h1 class="book-title">Trường Ca Achilles</h1>
+            <p class="book-author-line">Đối tượng khởi tạo: Madeline Miller</p>
+            <span class="genre-pill"><span class="genre-dot"></span>THẦN THOẠI • BI KỊCH • TÂM LÝ</span>
+          </div>
+
+          <!-- ===================================================
+               TẦNG 1: HỒ SƠ CÔNG KHAI (CẤP 1)
+               =================================================== -->
+          <div class="tier-1-content">
+            <section class="containment-box">
+              <h2 class="section-heading">MỤC 01 // HỒ SƠ TÁC GIẢ &amp; NGUỒN CẢM HỨNG</h2>
+              <p>Madeline Miller (sinh năm 1978) là nhà văn kiêm học giả cổ điển người Mỹ. Hơn mười năm giảng dạy tiếng Hy Lạp cổ, tiếng Latin và kịch Shakespeare đã nuôi dưỡng trong bà niềm say mê sâu sắc với thế giới sử thi cổ đại. Bà dành trọn một thập kỷ để hoàn thiện tiểu thuyết đầu tay <em>Trường ca Achilles</em>, thổi một luồng sinh khí mềm mại vào thiên anh hùng ca <em>Iliad</em> của Homer.</p>
+            </section>
+
+            <section class="dossier-section">
+              <h2 class="section-heading">MỤC 02 // MÔ TẢ VẬT THỂ</h2>
+              <p>Patroclus là một hoàng tử nhỏ bé, vụng về và sớm bị lưu đày đến vương quốc Phthia xa lạ. Giữa triều đình mới đầy ánh nhìn dè chừng, cậu bất ngờ được Achilles — vị hoàng tử mang dòng máu á thần rực rỡ, mạnh mẽ và hoàn mỹ bậc nhất Hy Lạp — chọn làm người bạn đồng hành duy nhất.</p>
+              <p>Từ những năm tháng theo học nhân mã Chiron trên đỉnh núi Pelion ngập nắng cho tới ngày lời thề xưa gọi các vị vua Hy Lạp vượt biển tiến đánh thành Troy, cả hai cùng bước vào cuộc chiến lịch sử nơi vinh quang và số phận đã được các vị thần định sẵn.</p>
+            </section>
+
+            <section class="dossier-section log-box">
+              <h2 class="section-heading">MỤC 03 // NHẬT KÝ TIẾP XÚC</h2>
+              <div class="log-meta">ĐÁNH GIÁ SƠ BỘ // GÓC NHÌN PHÊ BÌNH</div>
+              <p>Thay vì tái hiện chiến trường thành Troy bằng tiếng gươm đao vang dội quen thuộc của sử thi cổ đại, Madeline Miller chọn một điểm nhìn hẹp mà sâu: đôi mắt trần thế của Patroclus. Chính sự dịch chuyển góc kể này làm mềm đi lớp giáp đồng lạnh lẽo của thần thoại Hy Lạp, đưa những cái tên vốn chỉ còn là tượng đài đá trong sách lịch sử trở lại thành những con người bằng xương bằng thịt. Ngôn ngữ trong trẻo, giàu nhạc tính của tác phẩm tựa như khúc đàn lyre chậm rãi dẫn người đọc rời khỏi thanh xuân êm đềm để hướng thẳng về cơn bão lớn ngoài khơi xa.</p>
+            </section>
+
+            <!-- NÚT MỞ KHÓA CẤP 4 -->
+            <div class="clearance-gate">
+              <p class="gate-note">CẢNH BÁO: HỒ SƠ NÀY CÒN PHỤ LỤC BỊ NIÊM PHONG CHỨA NHẬN THỨC ĐỘC VÀ NỘI DUNG BỊ XÓA.</p>
+              <label for="auth-toggle" class="auth-btn">[ CUNG CẤP QUYỀN TRUY CẬP CẤP 4 — GIẢI MẬT HỒ SƠ GỐC ]</label>
+            </div>
+          </div>
+
+          <!-- ===================================================
+               TẦNG 2: HỒ SƠ GIẢI MẬT (CẤP 4)
+               =================================================== -->
+          <div class="tier-4-content">
+            <div class="declassified-banner">
+              [ XÁC THỰC THÀNH CÔNG ] — BẠN ĐANG XEM BẢN GỐC CẤP 4.
+            </div>
+
+            <section class="containment-box">
+              <h2 class="section-heading">MỤC 01 // HỒ SƠ TÁC GIẢ &amp; NGUỒN CẢM HỨNG (BẢN GIẢI MẬT)</h2>
+              <p>Nền tảng nghiên cứu văn học cổ điển tại Đại học Brown cùng nghệ thuật biên kịch tại Yale giúp Madeline Miller nhìn thấu khoảng trống cảm xúc mà Homer cố tình bỏ ngỏ trong <em>Iliad</em>. Suốt hàng nghìn năm, độc giả vẫn tự hỏi vì sao nỗi đau trước cái chết của Patroclus lại đủ sức đánh sập hoàn toàn lý trí của vị chiến binh bất khả chiến bại nhất Hy Lạp.</p>
+              <p>Rời bỏ hào quang của những vị thần trên đỉnh Olympus, Miller kiên nhẫn lần theo những mảnh vỡ dịu dàng nằm giữa dòng máu sử thi, để chạm vào câu hỏi tàn nhẫn nhất: <span class="redacted" tabindex="0">giữa một thế giới nơi định mệnh chỉ tôn thờ vinh quang bất tử, thứ mong manh như tình yêu phàm trần liệu có cơ hội nào sống sót?</span></p>
+            </section>
+
+            <section class="dossier-section">
+              <h2 class="section-heading">MỤC 02 // MÔ TẢ VẬT THỂ (NỘI DUNG ĐẦY ĐỦ)</h2>
+              <p>Ánh hào quang của Achilles ngay từ thuở thiếu thời đã đi kèm một bản án: chiến công rực rỡ nhất tại thành Troy sẽ đổi bằng sinh mạng ngắn ngủi của chính chàng. Suốt mười năm chiến tranh hao mòn, dưới ánh nhìn khinh miệt lạnh lẽo của nữ thần biển Thetis — người luôn căm ghét Patroclus vì sợ sự dịu dàng phàm tục sẽ kéo tụt vị thế á thần của con trai mình — tình cảm giữa cả hai trở thành ốc đảo mỏng manh duy nhất giữa biển máu.</p>
+              <p>Thế nhưng lòng kiêu hãnh của kẻ mang danh “Đệ nhất chiến binh Hy Lạp” dần ăn mòn Achilles. Khi xung đột với vua Agamemnon nổ ra, chàng lạnh lùng rút lui khỏi chiến trận, bỏ mặc quân Hy Lạp ngã xuống chỉ để bảo toàn danh dự cá nhân. Trong cơn tuyệt vọng nhìn đồng đội bị thiêu rụi, <span class="redacted" tabindex="0">Patroclus khoác lên mình bộ giáp của Achilles để ra trận thay chàng nhằm đánh lạc hướng quân Troy — và gục ngã dưới mũi giáo của Hector.</span></p>
+              <p>Cái chết ấy xé toạc phần người cuối cùng trong Achilles. Chàng lao ra chiến trường như một ngọn lửa tự thiêu, hạ sát Hector để trả thù rồi bình thản đón nhận mũi tên định mệnh từ Paris. Ngay cả khi cả hai đã hóa thành tro bụi, <span class="redacted" tabindex="0">con trai Achilles là Pyrrhus vẫn lạnh lùng gạch tên Patroclus khỏi bia mộ chung, giam giữ linh hồn cậu lang thang trong bóng tối — cho đến ngày chính nữ thần Thetis, khi lắng nghe từng mảnh ký ức của cậu, tự tay khắc tên hai người cạnh nhau để họ tìm thấy nhau nơi cõi âm.</span></p>
+            </section>
+
+            <section class="dossier-section log-box">
+              <h2 class="section-heading">MỤC 03 // NHẬT KÝ TIẾP XÚC — BÁO CÁO NGHIÊN CỨU VIÊN</h2>
+              <div class="log-meta">TRẠNG THÁI: ĐÃ XÁC THỰC CẤP 4 // GHI CHÉP CẢM NHẬN CÁ NHÂN</div>
+              <p>Cái tài lớn nhất của Madeline Miller không nằm ở việc giấu một cú ngoặt bất ngờ — bởi bất cứ ai từng nghe tên thành Troy đều biết trước cái kết đẫm máu ấy. Sức công phá của tác phẩm lại sinh ra từ chính cảm giác bất lực khi nhìn thấy trước định mệnh: từng buổi chiều yên ả trên đỉnh Pelion, từng tiếng đàn, từng cái chạm tay trong trẻo đều mang theo bóng đổ lặng lẽ của lời tiên tri. Niềm hạnh phúc càng sáng trong bao nhiêu, cảm giác thời gian đang cạn dần dưới chân nhân vật lại càng buốt giá bấy nhiêu.</p>
+              <p>Bằng cách đặt ngòi bút vào tay một Patroclus yếu đuối, thiếu thiên phú chiến trận và giàu lòng trắc ẩn, tác giả đã âm thầm giải thiêng khái niệm <em>kleos</em> — thứ vinh quang đẫm máu mà thế giới anh hùng cổ đại tôn thờ. <span class="highlight-sweep">Bi kịch thật sự của Achilles không nằm ở mũi tên định mệnh, mà ở khoảnh khắc chàng nhận ra mình đã đánh đổi thứ duy nhất giữ mình ở lại làm người để lấy một cái tên vang vọng trong cõi hư vô.</span></p>
+              <p>Ở những trang cuối, khi mạch tự sự thoát khỏi thân xác để lơ lửng như một linh hồn bên ngôi mộ lạnh, giọng văn của Miller đạt tới độ lắng đọng hiếm thấy. Không một tiếng khóc gào hay lời oán trách số phận, chỉ có sự chuyển hóa âm thầm của nữ thần Thetis trước sức bền của ký ức — biến một thiên sử thi về chiến tranh thành lời khẳng định dịu dàng mà day dứt: đế chế rồi sẽ sụp đổ, gươm giáo rồi sẽ rỉ sét, chỉ còn cách ta nhớ về nhau là đủ sức đi xuyên qua bóng tối.</p>
+            </section>
+
+            <!-- NÚT KHÓA LẠI VỀ CẤP 1 -->
+            <div class="clearance-gate">
+              <p class="gate-note">HÃY NIÊM PHONG LẠI TỆP SAU KHI HOÀN TẤT NGHIÊN CỨU.</p>
+              <label for="auth-toggle" class="auth-btn auth-btn-lock">[ NIÊM PHONG LẠI HỒ SƠ — QUAY VỀ CẤP 1 ]</label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ĐIỀU HƯỚNG CUỐI TRANG THEO ĐÚNG THỨ TỰ -->
+      <footer class="dossier-footer">
+        <a href="book-2.html" class="footer-nav-btn">← BOOK-002</a>
+        <a href="index.html" class="footer-nav-btn">DANH MỤC KHO</a>
+        <a href="book-4.html" class="footer-nav-btn">BOOK-004 →</a>
+      </footer>
+    </article>
+  </main>
+
+</body>
+</html>
