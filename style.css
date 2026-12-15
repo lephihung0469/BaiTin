@@ -1179,13 +1179,10 @@ img {
   .collage-track {
     grid-template-columns: repeat(3, 1fr);
   }
-
-  .nav-inner {
-    justify-content: center;
-  p {
+}
+  p, p span, p em, p strong {
   font-family: "Times New Roman", Times, serif !important;
   font-size: 13pt !important;
-  line-height: 1.5;
 }
 
 
