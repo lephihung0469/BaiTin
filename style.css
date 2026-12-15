@@ -1182,13 +1182,11 @@ img {
 
   .nav-inner {
     justify-content: center;
-  }
-p,
-.dossier-content p,
-.containment-box p,
-.dossier-section p {
-  font-family: "Times New Roman", Times, serif;
-  font-size: 13pt;
+  p {
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 13pt !important;
+  line-height: 1.5;
 }
+
 
 
