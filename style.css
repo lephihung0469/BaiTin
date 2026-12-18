@@ -1,34 +1,22 @@
-/* =========================================================
-   KHO LƯU TRỮ TỐI (DARK ARCHIVE) — STYLE.CSS 
-   ========================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,500;0,600;1,400;1,500&display=swap');
-
-/* Chuyển trang mượt giữa 6 file HTML (chạy mượt nhất khi mở bằng Live Server) */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;600;700&display=swap');
 @view-transition {
   navigation: auto;
 }
 
-/* =========================================================
-   1. BẢNG MÀU CHỦ ĐẠO (CHỈNH MÀU TOÀN WEB Ở ĐÂY)
-   ========================================================= */
 :root {
-  /* Nền và bề mặt tối trầm */
   --bg-deep: #0a0b0e;
   --bg-surface: #121419;
   --bg-panel: #171a21;
   --bg-inset: #0e1015;
 
-  /* Viền và đường kẻ */
   --border-subtle: rgba(255, 255, 255, 0.08);
   --border-strong: rgba(255, 255, 255, 0.16);
 
-  /* Màu chữ */
   --text-main: #e4e6ec;
   --text-soft: #b2b7c4;
   --text-muted: #787f91;
 
-  /* 3 tông màu thể loại (Xanh lá trầm / Vàng hổ phách trầm / Đỏ bầm trầm) */
   --genre-green: #4a8b6c;
   --genre-green-soft: rgba(74, 139, 108, 0.14);
   --genre-green-text: #86c7a7;
@@ -41,18 +29,14 @@
   --genre-red-soft: rgba(166, 58, 66, 0.16);
   --genre-red-text: #e08289;
 
-  /* Biến màu nhấn mặc định (sẽ tự đổi theo class theme-green / theme-amber / theme-red ở thẻ <body>) */
   --accent: #a63a42;
   --accent-soft: rgba(166, 58, 66, 0.16);
   --accent-text: #e08289;
 
-  /* Font chữ */
   --font-mono: 'IBM Plex Mono', Consolas, monospace;
   --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
-  --font-serif: 'Lora', Georgia, serif;
 }
 
-/* Đổi tông màu theo thể loại gắn ở thẻ <body> mỗi trang sách */
 body.theme-green {
   --accent: var(--genre-green);
   --accent-soft: var(--genre-green-soft);
@@ -71,9 +55,6 @@ body.theme-red {
   --accent-text: var(--genre-red-text);
 }
 
-/* =========================================================
-   2. RESET & NỀN LƯỚI TỌA ĐỘ + NHIỄU HẠT MỜ
-   ========================================================= */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -94,7 +75,6 @@ body {
   position: relative;
 }
 
-/* Lớp lưới tọa độ mảnh tạo cảm giác kho lưu trữ */
 body::before {
   content: "";
   position: fixed;
@@ -107,7 +87,6 @@ body::before {
   z-index: 0;
 }
 
-/* Lớp viền tối góc (vignette) */
 body::after {
   content: "";
   position: fixed;
@@ -127,9 +106,6 @@ img {
   max-width: 100%;
 }
 
-/* =========================================================
-   3. THANH ĐIỀU HƯỚNG (NAVBAR DÙNG CHUNG)
-   ========================================================= */
 .archive-nav {
   position: sticky;
   top: 0;
@@ -220,9 +196,6 @@ img {
   font-weight: 600;
 }
 
-/* =========================================================
-   4. TRANG CHỦ: NỀN BÌA SÁCH MỜ & KHO NIÊM PHONG
-   ========================================================= */
 .home-backdrop {
   position: fixed;
   inset: 0;
@@ -323,7 +296,6 @@ img {
   margin: 0 auto 2.2rem;
 }
 
-/* Khung thống kê duy nhất ở chính giữa Trang Chủ */
 .archive-stat-center {
   display: flex;
   justify-content: center;
@@ -358,7 +330,6 @@ img {
   color: var(--text-main);
 }
 
-/* Lưới 5 thẻ hồ sơ ngoài Trang Chủ */
 .section-divider {
   display: flex;
   align-items: center;
@@ -506,9 +477,6 @@ img {
   align-items: center;
 }
 
-/* =========================================================
-   5. TRANG CHI TIẾT SÁCH (BOOK-1 -> BOOK-5)
-   ========================================================= */
 .dossier-wrapper {
   position: relative;
   z-index: 2;
@@ -517,7 +485,6 @@ img {
   padding: 2.2rem 1.5rem 4.5rem;
 }
 
-/* Checkbox ẩn điều khiển mở khóa Cấp 4 (đặt trực tiếp đầu .dossier-wrapper) */
 .auth-checkbox {
   position: absolute;
   opacity: 0;
@@ -526,7 +493,6 @@ img {
   height: 1px;
 }
 
-/* Tia quét dữ liệu khi bấm mở khóa Cấp 4 */
 .scan-beam {
   position: fixed;
   left: 0;
@@ -556,7 +522,6 @@ img {
   100% { top: 105vh; opacity: 0; }
 }
 
-/* Khung hồ sơ chính */
 .dossier-sheet {
   position: relative;
   background: var(--bg-surface);
@@ -580,7 +545,6 @@ img {
   }
 }
 
-/* Thanh thông số đầu hồ sơ */
 .dossier-meta-bar {
   display: flex;
   align-items: center;
@@ -641,7 +605,6 @@ img {
   display: inline;
 }
 
-/* Con dấu đỏ bầm đóng "CỘP" khi mở khóa Cấp 4 */
 .classified-stamp {
   position: absolute;
   top: 4.5rem;
@@ -681,7 +644,6 @@ img {
   }
 }
 
-/* Bố cục chia 2 cột (Cột trái cố định ảnh, Cột phải cuộn chữ) */
 .dossier-grid {
   display: grid;
   grid-template-columns: 310px 1fr;
@@ -697,7 +659,6 @@ img {
   gap: 1.8rem;
 }
 
-/* Khung Ảnh Bìa 3D giải mật màu */
 .evidence-frame {
   background: var(--bg-inset);
   border: 1px solid var(--border-subtle);
@@ -769,14 +730,12 @@ img {
   text-align: center;
 }
 
-/* Thẻ Tác Giả kiểu Polaroid có ghim giấy + Lật mặt 3D */
 .author-flip-card {
   perspective: 1000px;
   position: relative;
   cursor: pointer;
 }
 
-/* Chiếc ghim giấy giả bằng CSS */
 .paperclip {
   position: absolute;
   top: -11px;
@@ -887,7 +846,6 @@ img {
 }
 
 .author-quote {
-  font-family: var(--font-serif);
   font-style: italic;
   font-size: 0.98rem;
   line-height: 1.7;
@@ -930,7 +888,6 @@ img {
   color: var(--text-muted);
 }
 
-/* Cơ chế chuyển Tầng 1 <-> Tầng 4 */
 .tier-4-content {
   display: none;
 }
@@ -955,7 +912,6 @@ img {
   }
 }
 
-/* Mục 01 // Hồ Sơ Tác Giả (Kiểu Quy trình quản thúc đặc biệt) */
 .containment-box {
   background: var(--bg-inset);
   border: 1px solid var(--border-subtle);
@@ -994,7 +950,6 @@ img {
   margin-bottom: 0;
 }
 
-/* Khung Nhật Ký Tiếp Xúc (Cảm nhận cá nhân) */
 .log-box {
   background: rgba(255, 255, 255, 0.02);
   border: 1px solid var(--border-subtle);
@@ -1011,7 +966,6 @@ img {
   border-bottom: 1px dashed var(--border-subtle);
 }
 
-/* Thanh thông báo mở khóa ở Tầng 4 */
 .declassified-banner {
   font-family: var(--font-mono);
   font-size: 0.76rem;
@@ -1024,7 +978,6 @@ img {
   margin-bottom: 1.5rem;
 }
 
-/* Hiệu ứng bôi đen [BỊ XÓA] — rê chuột hoặc bấm vào để lộ chữ */
 .redacted {
   background-color: #050608;
   color: transparent;
@@ -1045,7 +998,6 @@ img {
   outline: none;
 }
 
-/* Hiệu ứng bút dạ quang tự quét chữ ở phần Cảm nhận Tầng 4 */
 .highlight-sweep {
   padding: 0.08rem 0.25rem;
   border-radius: 2px;
@@ -1067,7 +1019,6 @@ img {
   to { background-size: 100% 100%; }
 }
 
-/* Cổng xác thực Cấp 4 */
 .clearance-gate {
   margin-top: 2rem;
   padding: 1.4rem 1.5rem;
@@ -1118,7 +1069,6 @@ img {
   box-shadow: none;
 }
 
-/* Điều hướng cuối mỗi trang sách (Trang trước / Kho / Trang sau) */
 .dossier-footer {
   margin-top: 2.5rem;
   padding-top: 1.4rem;
@@ -1148,9 +1098,6 @@ img {
   background: var(--accent-soft);
 }
 
-/* =========================================================
-   6. RESPONSIVE CHO ĐIỆN THOẠI & MÀN HÌNH NHỎ
-   ========================================================= */
 @media (max-width: 880px) {
   .dossier-grid {
     grid-template-columns: 1fr;
@@ -1180,14 +1127,20 @@ img {
     grid-template-columns: repeat(3, 1fr);
   }
 }
-  p, p span, p em, p strong {
-  font-family: "Times New Roman", Times, serif !important;
-  font-size: 13pt !important;
+  .dossier-section p,
+.dossier-section p span,
+.dossier-section p em,
+.dossier-section p strong,
+.containment-box p,
+.containment-box p span,
+.containment-box p em,
+.containment-box p strong {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 13pt;
 }
-/* KHUNG CHỮ KÝ & THỜI GIAN CUỐI MỤC 03 */
 .log-signature {
   text-align: right;
-  font-family: monospace;
+  font-family: var(--font-mono);
   font-size: 0.82rem;
   color: rgba(255, 255, 255, 0.55);
   margin-top: 18px;
@@ -1196,7 +1149,6 @@ img {
   line-height: 1.9;
 }
 
-/* VỆT BÔI ĐEN VĨNH VIỄN — KHÔNG THỂ GIẢI MÃ */
 .expunged {
   display: inline-block;
   background: repeating-linear-gradient(
@@ -1217,50 +1169,32 @@ color: transparent !important;
   -webkit-user-select: none;
   cursor: not-allowed;  
 }
-/* DÒNG NHẮC LẬT THẺ POLAROID */
-.flip-hint {
-  font-family: monospace;
-  font-size: 0.68rem;
-  letter-spacing: 0.6px;
-  opacity: 0.65;
-  margin-top: 4px;
-}
-
-/* THẺ PHỤ LỤC HƯỚNG DẪN TƯƠNG TÁC Ở CỘT TRÁI */
-.archive-guide-summary {
-  cursor: pointer;
-  user-select: none;
-  list-style: none;
-}
-
-.archive-guide-summary::-webkit-details-marker {
-  display: none;
-}
-
-.archive-guide[open] .guide-toggle-text {
+.micro-hint {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.4px;
   opacity: 0.55;
+  margin-top: 10px;
+  user-select: none;
 }
 
-.archive-guide-body {
-  padding-top: 12px;
-  font-family: monospace;
-  font-size: 0.78rem;
-  line-height: 1.65;
-  opacity: 0.88;
+.flip-hint {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.3px;
+  opacity: 0.58;
+  margin-top: 3px;
+  line-height: 1.2;
+  user-select: none;
 }
 
-.guide-list {
-  margin: 0;
-  padding-left: 16px;
+.damage-tag {
+  font-size: 0.72rem;
+  opacity: 0.65;
+  margin-left: 4px;
 }
-
-.guide-list li {
-  margin-bottom: 8px;
+.home-subtitle,
+.card-teaser {
+  font-family: "Times New Roman", Times, serif;
 }
-
-.guide-list li:last-child {
-  margin-bottom: 0;
-}
-
-
-
